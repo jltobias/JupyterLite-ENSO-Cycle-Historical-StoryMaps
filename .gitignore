@@ -1,0 +1,9 @@
+site/
+book/_build/
+book/data/
+lab/files/
+.tmp/
+.jupyterlite.doit.db
+.ipynb_checkpoints/
+__pycache__/
+*.pyc

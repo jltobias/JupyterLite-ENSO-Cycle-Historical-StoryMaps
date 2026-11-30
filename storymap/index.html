@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#092734">
+  <meta name="description" content="A sourced map tour of El Niño and La Niña cycles from 1950 to the developing 2026 event.">
+  <title>ENSO cycles, 1950–2026 | Historical StoryMap</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#story-title">Skip to story</a>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="./">ENSO <span>1950—2026</span></a>
+      <nav aria-label="Project"><a href="./book/">Book</a><a href="./lab/lab/index.html">Lab</a><a href="./views.html#map3d">3D views</a><a href="./observations.html">Observed data</a><a href="https://github.com/jltobias/JupyterLite-ENSO-Cycle-Historical-StoryMaps/blob/main/REFERENCES.md">Sources</a></nav>
+    </header>
+    <section class="timeline" aria-label="ENSO timeline">
+      <div class="timeline-intro"><span class="eyebrow">PACIFIC TIME ATLAS</span><strong id="timeline-period">1957–58</strong><span>11 selected chapters · full RONI series below</span></div>
+      <div id="timeline-events" class="timeline-events"></div>
+      <div id="chart" class="chart" role="img" aria-label="NOAA RONI seasonal series, 1950 to 2026"></div>
+    </section>
+    <main class="workspace">
+      <article class="story-panel" aria-labelledby="story-title">
+        <div class="story-scroll">
+          <div class="story-meta"><span class="eyebrow" id="chapter">THE EARLY INSTRUMENTAL RECORD</span><span id="stop-number">01 / 11</span></div>
+          <h1 id="story-title">The 1957–58 warm event</h1>
+          <p class="period" id="period">1957–58</p>
+          <div class="phase-row"><span id="phase" class="phase warm">El Niño</span><span id="region">Central and eastern equatorial Pacific</span></div>
+          <div class="metric"><span>NOAA RONI · SELECTED THREE-MONTH SEASON</span><strong id="value">+1.9°C</strong><small id="season">DJF 1958</small></div>
+          <p class="summary" id="summary"></p>
+          <div class="question"><span class="eyebrow">LOOK CLOSER</span><p id="question"></p></div>
+          <div class="links"><a id="data-link" href="https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/" target="_blank" rel="noopener noreferrer">NOAA RONI data ↗</a><a id="reading-link" href="#" target="_blank" rel="noopener noreferrer">Research reading ↗</a><a href="./observations.html">Observed SST maps ↗</a><a href="./views.html#map2d">Open 2D map ↗</a><a href="./views.html#globe">Open globe ↗</a></div>
+          <details><summary>All chapters</summary><ol id="stop-list"></ol></details>
+          <p class="method">The map highlights the fixed Niño 3.4 index region, not the spatial footprint of each event. RONI is a three-month index, not a gridded sea surface temperature map. NOAA can revise recent values. Last checked 30 November 2026. <a href="https://github.com/jltobias/JupyterLite-ENSO-Cycle-Historical-StoryMaps/blob/main/DATA.md">Methods and source ledger</a>.</p>
+        </div>
+        <div class="controls"><button id="prev" type="button">← Previous</button><span id="progress">1 of 11</span><button id="next" type="button">Next →</button></div>
+      </article>
+      <section class="map-panel" aria-label="Pacific region map">
+        <div id="map" aria-label="Interactive map of the tropical Pacific and Niño 3.4 region"></div>
+        <div id="map-error" class="map-error" hidden>Interactive map unavailable. The map key and source links remain available.</div>
+        <div class="map-label"><span class="eyebrow">OCEAN INDEX REGION</span><strong>Niño 3.4</strong><small>5°S–5°N · 170°W–120°W</small><p>Same reference area for every chapter. Shading marks the index region; it is not an observed anomaly field.</p></div>
+        <div class="map-actions"><button id="reset-map" type="button">Pacific view</button><button id="fullscreen" type="button">Full screen</button></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

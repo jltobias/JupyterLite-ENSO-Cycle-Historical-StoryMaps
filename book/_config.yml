@@ -1,0 +1,16 @@
+title: ENSO cycles, 1950–2026
+author: JupyterLite-ENSO-Cycle-Historical-StoryMaps contributors
+copyright: "2026"
+only_build_toc_files: true
+execute:
+  execute_notebooks: force
+  run_in_temp: false
+  timeout: 120
+repository:
+  url: https://github.com/jltobias/JupyterLite-ENSO-Cycle-Historical-StoryMaps
+  branch: main
+  path_to_book: book
+html:
+  use_repository_button: true
+  use_edit_page_button: true
+  baseurl: https://jltobias.github.io/JupyterLite-ENSO-Cycle-Historical-StoryMaps/book/

@@ -1,0 +1,14 @@
+format: jb-book
+root: index
+chapters:
+  - file: enso-basics
+  - file: early-cycles
+  - file: observing-era
+  - file: recent-cycles
+  - file: developing-2026
+  - file: maps-and-methods
+  - file: observed-fields
+  - file: notebooks/history
+  - file: notebooks/cycles
+  - file: notebooks/regions
+  - file: references
