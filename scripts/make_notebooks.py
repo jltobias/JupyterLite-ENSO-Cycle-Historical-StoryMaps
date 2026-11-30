@@ -138,4 +138,41 @@ display(SVG(svg))"""),
 RONI reduces a complex basin pattern to one seasonal number. Research on the 2023–24 event found a spatial double peak ([Geng et al., 2024](https://doi.org/10.1038/s43247-024-01870-1)) and unusual ocean–atmosphere coupling ([Peng et al., 2025](https://doi.org/10.1038/s41561-025-01700-9)). The [3D explorer](https://jltobias.github.io/JupyterLite-ENSO-Cycle-Historical-StoryMaps/views.html#map3d) visualizes the index conceptually; it does not provide an observed SST raster."""),
 ])
 
-print("Wrote history.ipynb, cycles.ipynb, regions.ipynb")
+save("health", [
+    md("""# ENSO seasons and selected disease records
+
+This notebook places six sourced reporting or study windows alongside the [NOAA CPC RONI](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/) snapshot. It does **not** test whether ENSO caused an outbreak or estimate disease burden. Each date window and evidence label is explained in [HEALTH.md](https://github.com/jltobias/JupyterLite-ENSO-Cycle-Historical-StoryMaps/blob/main/HEALTH.md). [NASA SVS 4785](https://svs.gsfc.nasa.gov/4785) is a related derived visualization; its older ONI/ERSSTv4 values are not used here."""),
+    code("""import csv
+import json
+from datetime import date
+from pathlib import Path
+
+events = json.loads(Path('../data/health_events.json').read_text(encoding='utf-8'))
+seasons = 'DJF JFM FMA MAM AMJ MJJ JJA JAS ASO SON OND NDJ'.split()
+with Path('../data/roni.csv').open(newline='', encoding='utf-8') as file:
+    rows = list(csv.DictReader(file))
+roni = [(date(int(row['year']), index + 1, 15), season, float(row[season]))
+        for row in rows for index, season in enumerate(seasons) if row[season] != '']
+print(f'{len(events)} curated health records; {len(roni)} published RONI seasons')
+for event in events:
+    print(f"{event['start']} to {event['end']}  {event['disease']:<17} {event['evidence']}")"""),
+    md("""## Inspect one window
+
+Change `selected_id` and rerun. RONI seasons are placed at the **15th of their center month** for this descriptive comparison. Approximate or report-date bounds are documented in each event's `dateNote`. The printed values are not outbreak risk estimates."""),
+    code("""selected_id = 'dengue-2015'  # Try 'ebola-1976', 'rvf-1997', 'malaria-1999', 'rvf-2006', 'ebola-2014'
+event = next(item for item in events if item['id'] == selected_id)
+start, end = date.fromisoformat(event['start']), date.fromisoformat(event['end'])
+overlap = [(middle, season, value) for middle, season, value in roni if start <= middle <= end]
+print(event['disease'], '|', event['place'])
+print(event['dateNote'])
+print('Evidence label:', event['evidence'])
+print('Source:', event['sourceUrl'])
+for middle, season, value in overlap:
+    print(f'{middle}  {season}  {value:+.1f}°C')
+print(f'{len(overlap)} season centers inside the plotted window')"""),
+    md("""## Interpret the result
+
+A date match asks where to look next. Research on [RVF and climate signals](https://doi.org/10.1126/science.285.5426.397), [dengue during 2015–16](https://doi.org/10.1038/s41598-018-38034-z), and [changing malaria associations](https://doi.org/10.1186/1475-2875-7-140) uses regional climate and disease evidence beyond an ENSO index. A [Tanzania study](https://doi.org/10.1016/S0140-6736(00)90022-9) found less malaria despite more rain. The Ebola records here are chronological overlaps only."""),
+])
+
+print("Wrote history.ipynb, cycles.ipynb, regions.ipynb, health.ipynb")

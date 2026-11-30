@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import csv
 import json
+from datetime import date
 from pathlib import Path
 
 
@@ -33,7 +34,20 @@ def main() -> None:
         assert float(observed) == stop["roni"], (stop["id"], observed)
         assert (stop["roni"] > 0) == (stop["phase"] == "El Niño")
         assert stop["readingUrl"].startswith("https://")
-    print(f"Validated {len(rows)} RONI years and {len(stops)} selected chapters.")
+    events = json.loads((ROOT / "data" / "health_events.json").read_text(encoding="utf-8"))
+    assert len(events) == 6
+    assert len({event["id"] for event in events}) == len(events)
+    assert {event["disease"] for event in events} == {"Ebola", "Malaria", "Dengue", "Rift Valley fever"}
+    assert [event["start"] for event in events] == sorted(event["start"] for event in events)
+    for event in events:
+        start, end = date.fromisoformat(event["start"]), date.fromisoformat(event["end"])
+        assert date(1950, 1, 1) <= start <= end <= date(2026, 12, 31)
+        assert event["evidence"] in {"date_overlap", "climate_studied", "context_only"}
+        assert event["sourceUrl"].startswith("https://")
+        if "studyUrl" in event:
+            assert event["studyUrl"].startswith("https://")
+        assert event["dateNote"] and event["note"]
+    print(f"Validated {len(rows)} RONI years, {len(stops)} chapters, and {len(events)} health records.")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,17 @@
+# ENSO and disease histories
+
+The [interactive health timeline](https://jltobias.github.io/JupyterLite-ENSO-Cycle-Historical-StoryMaps/health.html) places six selected Ebola, malaria, dengue, and Rift Valley fever records next to the 1950–2026 [NOAA CPC RONI](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/) series. A shared time axis lets readers ask better questions; it is not evidence by itself that ENSO caused an outbreak.
+
+## Follow the evidence, not just the date
+
+The 1976 Yambuku Ebola outbreak and the 2014–16 West African Ebola epidemic are **date overlaps only** in this project. Their [WHO sources](https://iris.who.int/bitstream/handle/10665/261733/PMC2395567.pdf) and [outbreak history](https://www.who.int/emergencies/situations/ebola-outbreak-2014-2016-West-Africa/1000) document human transmission and response; the timeline does not make a climate attribution.
+
+For Rift Valley fever, [CDC's 1997–98 outbreak investigation](https://www.cdc.gov/mmwr/preview/mmwrhtml/00051976.htm) recorded severe flooding in northeastern Kenya and southern Somalia. [Linthicum et al. (1999)](https://doi.org/10.1126/science.285.5426.397) studied rainfall, Pacific and Indian Ocean SST anomalies, and satellite vegetation signals as outbreak predictors. [CDC's 2006–07 Kenya report](https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5604a3.htm) documents another outbreak with heavy rainfall and livestock exposure. The route from ENSO to local disease risk still depends on regional climate and ecology.
+
+The [1999 Kenya malaria report](https://www.who.int/emergencies/disease-outbreak-news/item/1999_07_14a-en) notes earlier 1997 El Niño rains and also describes drug resistance and strains on care. It is a later outbreak, not a simultaneous 1997–98 observation. A [study in Tanzania during the 1997–98 El Niño](https://doi.org/10.1016/S0140-6736(00)90022-9) found less malaria despite much more rain. [Zubair et al. (2008)](https://doi.org/10.1186/1475-2875-7-140) also found that the historical El Niño–malaria relationship in Sri Lanka changed over time.
+
+For dengue, [Anyamba et al. (2019)](https://doi.org/10.1038/s41598-018-38034-z) examined regional outbreaks and climate anomalies during 2015–16. [NASA SVS 4785](https://svs.gsfc.nasa.gov/4785) animates related 2009–18 monthly SST anomaly and disease-outbreak information. The NASA animation is a **derived visualization**: its Niño 3.4 line uses older NOAA ONI/ERSSTv4, while this book uses RONI/ERSSTv6. The animation's frames and outbreak reports are not ingested into this book. More recent [multi-country dengue modeling](https://doi.org/10.1038/s41467-025-63655-0) estimates possible ENSO-associated burden, with model assumptions and regional heterogeneity that should be kept visible.
+
+## Reproduce the chronology
+
+The [health notebook](notebooks/health.ipynb) reads the checked-in [six-record date set](https://github.com/jltobias/JupyterLite-ENSO-Cycle-Historical-StoryMaps/blob/main/data/health_events.json) and the same NOAA RONI snapshot as the StoryMap. It lists RONI seasons whose center month falls within a selected health reporting window. The [health source ledger](https://github.com/jltobias/JupyterLite-ENSO-Cycle-Historical-StoryMaps/blob/main/HEALTH.md) explains each window's precision and evidence label. See the [health references](https://github.com/jltobias/JupyterLite-ENSO-Cycle-Historical-StoryMaps/blob/main/REFERENCES.md#enso-climate-and-disease-patterns) for further research across malaria, dengue, cholera, and RVF.

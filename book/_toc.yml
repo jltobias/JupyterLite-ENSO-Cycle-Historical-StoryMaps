@@ -8,7 +8,9 @@ chapters:
   - file: developing-2026
   - file: maps-and-methods
   - file: observed-fields
+  - file: health-and-enso
   - file: notebooks/history
   - file: notebooks/cycles
   - file: notebooks/regions
+  - file: notebooks/health
   - file: references

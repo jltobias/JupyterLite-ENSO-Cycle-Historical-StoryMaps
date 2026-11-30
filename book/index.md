@@ -15,3 +15,5 @@ The 2026 account is dated **30 November 2026**. It separates observations from t
 The [methods chapter](maps-and-methods.md) describes the maps and diagrams. [References](references.md) links the publications and NOAA sources.
 
 The [observed-fields chapter](observed-fields.md) opens NOAA, NASA, ESA, C3S, and Copernicus Marine portals for actual SST and rainfall maps. It explains how their source datasets and baselines differ from the book's RONI timeline.
+
+The [health chapter](health-and-enso.md) and [interactive chronology](https://jltobias.github.io/JupyterLite-ENSO-Cycle-Historical-StoryMaps/health.html) compare selected disease reporting windows with ENSO seasons and label the evidence behind each possible relationship.

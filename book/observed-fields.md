@@ -8,6 +8,8 @@ The historical tour follows one consistent numerical series, [NOAA CPC's ERSSTv6
 
 For satellite-based daily views, open [NASA Worldview's GHRSST MUR SST anomaly layer](https://worldview.earthdata.nasa.gov/?l=GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies%2CCoastlines_15m&lg=true&t=2023-10-22-T06%3A19%3A29Z&v=-250%2C-70%2C40%2C70). Move the time control to a date supported by the layer. The data layer describes a spatial sea surface temperature anomaly; it does not directly represent a three-month RONI season.
 
+[NASA Scientific Visualization Studio item 4785](https://svs.gsfc.nasa.gov/4785) is a historical **derived animation** of monthly SST anomalies, a Niño 3.4 index, and reported disease locations from 2009–18. It is useful for visual comparison with the [health chronology](health-and-enso.md), but not a source of raw, harmonized outbreak observations. NASA documents NOAA OI.v2 monthly SST and an older ONI/ERSSTv4 index; those values are not mixed with this book's RONI/ERSSTv6 series. The NASA page gives the underlying outbreak-report sources and credits.
+
 ## Work with data products
 
 | Provider | Product and role | Key comparison point |

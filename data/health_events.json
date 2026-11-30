@@ -1,0 +1,78 @@
+[
+  {
+    "id": "ebola-1976",
+    "disease": "Ebola",
+    "place": "Yambuku area, then Zaire (now DR Congo)",
+    "start": "1976-09-01",
+    "end": "1976-11-05",
+    "dateNote": "First recognized case to last case described by the investigation; dates are not the end of surveillance.",
+    "evidence": "date_overlap",
+    "note": "The outbreak falls during a warm RONI period. The WHO investigation documents transmission in people and health-care settings; this project makes no ENSO attribution.",
+    "sourceLabel": "WHO International Commission (1978)",
+    "sourceUrl": "https://iris.who.int/bitstream/handle/10665/261733/PMC2395567.pdf"
+  },
+  {
+    "id": "rvf-1997",
+    "disease": "Rift Valley fever",
+    "place": "Northeastern Kenya and southern Somalia",
+    "start": "1997-11-25",
+    "end": "1998-02-14",
+    "dateNote": "Illness-onset range in the CDC investigation, not the complete regional epidemic.",
+    "evidence": "climate_studied",
+    "note": "CDC documented RVF during severe floods. A later study linked East African RVF risk to rainfall, Pacific and Indian Ocean SST anomalies, and satellite vegetation signals.",
+    "sourceLabel": "CDC MMWR (1998)",
+    "sourceUrl": "https://www.cdc.gov/mmwr/preview/mmwrhtml/00051976.htm",
+    "studyLabel": "Linthicum et al. (1999)",
+    "studyUrl": "https://doi.org/10.1126/science.285.5426.397"
+  },
+  {
+    "id": "malaria-1999",
+    "disease": "Malaria",
+    "place": "Highland and other epidemic districts, Kenya",
+    "start": "1999-05-01",
+    "end": "1999-07-14",
+    "dateNote": "Approximate rise in cases to WHO report date; not a full outbreak duration.",
+    "evidence": "context_only",
+    "note": "WHO reported a severe 1999 malaria outbreak, noted earlier 1997 El Niño rains, and described drug resistance and health-system pressures. The 1999 date is not a contemporaneous El Niño attribution.",
+    "sourceLabel": "WHO Disease Outbreak News (1999)",
+    "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/1999_07_14a-en"
+  },
+  {
+    "id": "rvf-2006",
+    "disease": "Rift Valley fever",
+    "place": "Northeastern Kenya",
+    "start": "2006-11-30",
+    "end": "2007-01-25",
+    "dateNote": "First reported symptom onset to the CDC report date; not the outbreak's final end date.",
+    "evidence": "climate_studied",
+    "note": "CDC investigated an RVF outbreak during heavy rainfall and flooding. The report discusses satellite-based risk monitoring; local exposure and livestock conditions also matter.",
+    "sourceLabel": "CDC MMWR (2007)",
+    "sourceUrl": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5604a3.htm"
+  },
+  {
+    "id": "ebola-2014",
+    "disease": "Ebola",
+    "place": "West Africa, especially Guinea, Liberia, and Sierra Leone",
+    "start": "2014-03-01",
+    "end": "2016-06-30",
+    "dateNote": "WHO's March 2014–June 2016 broad outbreak period; month bounds are for plotting only.",
+    "evidence": "date_overlap",
+    "note": "The Ebola epidemic overlapped the 2015–16 El Niño in calendar time. That overlap is not evidence of ENSO causation; the outbreak history must be read through its own epidemiology and response context.",
+    "sourceLabel": "WHO West Africa outbreak overview",
+    "sourceUrl": "https://www.who.int/emergencies/situations/ebola-outbreak-2014-2016-West-Africa/1000"
+  },
+  {
+    "id": "dengue-2015",
+    "disease": "Dengue",
+    "place": "Brazil and Southeast Asia study regions",
+    "start": "2015-04-01",
+    "end": "2016-03-31",
+    "dateNote": "Study observation window; regional dengue outbreaks had different onset and end dates.",
+    "evidence": "climate_studied",
+    "note": "Anyamba and colleagues examined dengue activity with temperature and rainfall anomalies during the 2015–16 El Niño. The NASA SVS animation presents related SST and outbreak maps, but uses older NOAA ONI/ERSSTv4 rather than this project's RONI/ERSSTv6.",
+    "sourceLabel": "Anyamba et al. (2019)",
+    "sourceUrl": "https://doi.org/10.1038/s41598-018-38034-z",
+    "studyLabel": "NASA SVS visualization (2020)",
+    "studyUrl": "https://svs.gsfc.nasa.gov/4785"
+  }
+]
